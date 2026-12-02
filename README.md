@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |P.jagadeep | **Reg. No.:** |26000155 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |2-12-26 | **Batch / Section:** |2026-2030 |
 
 ---
 
