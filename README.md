@@ -149,6 +149,5 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 
 Vm – peak output voltage; Im – peak load current (Im = Vm / RL); RL – load resistance; f – supply frequency (50 Hz); C – filter capacitance; VNL – no-load voltage; VFL – full-load voltage.
 
-## RESULT
-
+## RESULT:
 Thus, the input and output waveforms of the half wave and full wave bridge rectifiers with and without filter were observed using Proteus.
